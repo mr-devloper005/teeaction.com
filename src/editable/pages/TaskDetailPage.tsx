@@ -410,7 +410,6 @@ function RelatedPanel({ task, post, related, compact = false, showPublished = tr
           <div className="mt-4 grid gap-3 text-sm font-bold text-[var(--slot4-page-text)]/74">
             <p className="inline-flex items-center gap-2"><Tag className="h-4 w-4" /> Task: {taskConfig?.label || task}</p>
             <p className="inline-flex items-center gap-2"><CheckCircle2 className="h-4 w-4" /> Site: {SITE_CONFIG.name}</p>
-            {showPublished && post.publishedAt ? <p>Published: {new Date(post.publishedAt).toLocaleDateString()}</p> : null}
           </div>
         </div>
       ) : null}
